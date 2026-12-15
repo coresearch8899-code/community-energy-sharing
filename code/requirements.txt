@@ -1,0 +1,22 @@
+# Versions used to produce the published results (Python 3.13.7, Windows 11)
+numpy==2.3.3
+scipy==1.16.2
+pandas==2.3.2
+highspy==1.14.0
+clarabel==0.11.1
+matplotlib==3.10.7
+pvlib==0.16.1
+xarray==2026.9.0
+netCDF4==1.7.5
+pandapower==3.5.6
+simbench==1.6.3
+scikit-learn==1.7.2
+xgboost==3.4.1
+statsmodels==0.14.5
+openpyxl==3.1.5
+# manuscript build only
+python-docx==1.2.0
+latex2mathml==3.81.1
+lxml==6.0.2
+# unit tests
+pytest==9.2.0
